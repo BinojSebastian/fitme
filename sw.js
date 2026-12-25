@@ -1,6 +1,6 @@
 /* Fit-Me · Service Worker: vollständiges Offline-Caching aller App-Dateien.
    Strategie: sofort aus dem Cache starten, im Hintergrund aktualisieren. */
-const CACHE = 'fitme-2.0.0-c371abe5';
+const CACHE = 'fitme-3.0.0-fff2475e';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
